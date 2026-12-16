@@ -1,6 +1,6 @@
 ## Hi there 👋
 ## University Projects:
-> #### [Online Code Compiler & Sandbox](https://github.com/rachdocx/CCMSA-FMI-2026-Online-Code-Editor-Sandbox/tree/main/Project) !WIP! | Cloud Computing Microservices: Azure | .NET | React 
+> #### [Online Code Compiler & Sandbox](https://github.com/rachdocx/CCMSA-FMI-2026-Online-Code-Editor-Sandbox/tree/main/Project) !WIP! | Azure | .NET | React 
 > #### [BrainFxxx Interpreter and Optimizer](https://github.com/rachdocx/CC-FMI-2026/tree/main/Proiecte/BrainF_Interpreter/bf_interpreter) | Rust | Abstract Syntax Tree
 > #### [Signal Object Detection - Kaggle Competition: ML Models and Doc](https://github.com/rachdocx/IA-FMI-2026/tree/main/SignalObjectDetection-Kaggle/src) | PyTorch | Scikit-learn | NumPy 
 > #### [Full Stack Music Streaming Platform App](https://github.com/rachdocx/PAO-FMI-2026/tree/main/Proiect/MP3MediaPlayer) | Java | Hibernate | MySQL | JavaFX
